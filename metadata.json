@@ -1,0 +1,6 @@
+{
+  "name": "Pinguin Blast",
+  "description": "Game puzzle Block Blast 3D bertema pinguin di dunia salju dengan fisika es berkilau, kombo beruntun, dan maskot pinguin interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
